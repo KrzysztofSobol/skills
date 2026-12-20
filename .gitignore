@@ -1,0 +1,17 @@
+# Not skills: Claude internals / local state
+.trash/
+synced/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Build / runtime leftovers
+node_modules/
+*.log
+.env
+.env.*
